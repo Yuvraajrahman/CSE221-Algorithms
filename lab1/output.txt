@@ -1,0 +1,5 @@
+1has odd parity  and madam is a palidrome
+2has even parity and apple is not a  palidrome
+3.6cannot have parity  and racecar is a palidrome
+89has odd parity and parrot is not a  palidrome
+45.2cannot have parity and discord is not a  palidrome
